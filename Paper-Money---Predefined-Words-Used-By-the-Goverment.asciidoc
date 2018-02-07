@@ -8,8 +8,15 @@
 - 3. SALBONI : Inset L, M, N, P, Q.
 - 4. NASIK : Inset R, S, T, U, V.
 
-2. *Prefix* => First 3 latter in serial number on paper note i.e. '*2BN* 123456'
-3. *Serial Number* => 6 Digit number on front side of the note i.e '2BN *123456*'
-4. *Meaning of('star') in Serial Number of paper note* =>  These are the notes replaced in place of the notes which are found to be defective after the manufacturing process.
-5. *Governor* => Governor name on front side of the Note.
-6. *Year of manufacturing* => on the back side of the note.
+2. *Star Series:*
+- From the year 2006, the Reserve Bank of India issued notes with a * (Star) after the first 3 characters or prefix followed by the six digit serial number. These were used as replacement notes for errors in printing. These were issued initially in denominations of 10, 20, 50. From 2009 star or replacement notes were issued for Rs.100 also.
+The star series notes are identical to the existing banknotes in every respect except in the serial number where a * (star) is added in between the prefix and the serial number. Earlier to this, no replacement notes existed. For example 65B*441993 or 9AK*019993.
+
+3. *Prefix:* 
+- First 3 latter in serial number on paper note i.e. '*2BN* 123456'
+4. *Serial Number:*
+- 6 Digit number on front side of the note i.e '2BN *123456*'
+5. *Governor*
+- Governor name on front side of the Note.
+7. *Year of manufacturing*
+- on the below back side of the note.
