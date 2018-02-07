@@ -1,5 +1,5 @@
 - *Inset* => Light Alphabet Latter Watermark on Serial Number on Paper Note 
 - *Prefix* => First 3 latter in serial number on paper note i.e. '*2BN* 123456'
 - *Serial Number* => 6 Digit number on front side of the note i.e '2BN *123456*'
-- *Meaning of('*') in Serial Number* =>  These are the notes replaced in place of the notes which are found to be defective after the manufacturing process.
+- *Meaning of(*'*'*) in Serial Number* =>  These are the notes replaced in place of the notes which are found to be defective after the manufacturing process.
 - *Governor* => Governor name on front side of the Note.
