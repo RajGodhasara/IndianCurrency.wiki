@@ -3,3 +3,4 @@
 - *Serial Number* => 6 Digit number on front side of the note i.e '2BN *123456*'
 - *Meaning of('star') in Serial Number of paper note* =>  These are the notes replaced in place of the notes which are found to be defective after the manufacturing process.
 - *Governor* => Governor name on front side of the Note.
+- *Year of manufacturing* => on the back side of the note.
