@@ -1,18 +1,17 @@
-- *Inset:* The volume of banknotes printed in India is huge which necessitated the use of inset which in the case of Indian Banknotes is Alphabets. This inset is a capital letter and appears on the number panel. There are four different currency press that print notes for the Reserve Bank of India . Each of the four currency printers are allotted a separate set of inset letters for their internal identification purposes. For security reasons, the Reserve Bank of India does not reveal which inset letters are assigned for which printing press from where it originates. As in the case of the prefix, only twenty alphabets are used as insets. The alphabets that are excluded are I, J, O, X, Y, Z.
-
-Insets used by different printing press for ROI notes:
-
-The following insets have been assumed to be allotted to the four Printing press that print notes for the RBI. There is no official notification from RBI for security reasons, the inset allocation has been ascertained by the printer's name on the reams from the issued notes. It needs to be mentioned that all insets are so far not been used in one or all denominations of notes printed so far.
+1. *Inset:* 
+- The volume of banknotes printed in India is huge which necessitated the use of inset which in the case of Indian Banknotes is Alphabets. This inset is a capital letter and appears on the number panel. There are four different currency press that print notes for the Reserve Bank of India . Each of the four currency printers are allotted a separate set of inset letters for their internal identification purposes. For security reasons, the Reserve Bank of India does not reveal which inset letters are assigned for which printing press from where it originates. As in the case of the prefix, only twenty alphabets are used as insets. The alphabets that are excluded are I, J, O, X, Y, Z.
+- Insets used by different printing press for ROI notes:
+- The following insets have been assumed to be allotted to the four Printing press that print notes for the RBI. There is no official notification from RBI for security reasons, the inset allocation has been ascertained by the printer's name on the reams from the issued notes. It needs to be mentioned that all insets are so far not been used in one or all denominations of notes printed so far.
 1. MYSORE : Plain & Inset A, B, C, D.
 2. DEWAS : Inset E, F, G, H, K.
 3. SALBONI : Inset L, M, N, P, Q.
 4. NASIK : Inset R, S, T, U, V.
 
-Light Alphabet Latter Watermark on Serial Number on Paper Note.
+- Light Alphabet Latter Watermark on Serial Number on Paper Note.
 
 
-- *Prefix* => First 3 latter in serial number on paper note i.e. '*2BN* 123456'
-- *Serial Number* => 6 Digit number on front side of the note i.e '2BN *123456*'
-- *Meaning of('star') in Serial Number of paper note* =>  These are the notes replaced in place of the notes which are found to be defective after the manufacturing process.
-- *Governor* => Governor name on front side of the Note.
-- *Year of manufacturing* => on the back side of the note.
+2. *Prefix* => First 3 latter in serial number on paper note i.e. '*2BN* 123456'
+3. *Serial Number* => 6 Digit number on front side of the note i.e '2BN *123456*'
+4. *Meaning of('star') in Serial Number of paper note* =>  These are the notes replaced in place of the notes which are found to be defective after the manufacturing process.
+5. *Governor* => Governor name on front side of the Note.
+6. *Year of manufacturing* => on the back side of the note.
